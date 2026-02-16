@@ -1,0 +1,82 @@
+/* General Styles */
+body {
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+h1, h2 {
+    color: white;
+    font-family: 'Arial', sans-serif;
+}
+
+button {
+    margin-top: 40px;
+    padding: 15px 40px;
+    font-size: 20px;
+    border: none;
+    border-radius: 30px;
+    background: pink;
+    color: white;
+    cursor: pointer;
+    box-shadow: 0 0 20px #ff69b4;
+}
+
+button:hover {
+    background: #ff69b4;
+}
+
+/* Index Page */
+body {
+    background: linear-gradient(to right, #ff9ecb, #ffc0e0);
+}
+
+.love {
+    font-size: 120px;
+    margin-top: 50px;
+}
+
+/* Surprise Page */
+body {
+    background: pink;
+    color: white;
+    overflow: hidden;
+}
+
+h1 {
+    margin-top: 80px;
+    font-size: 40px;
+}
+
+h2 {
+    font-size: 25px;
+}
+
+.counter-box {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.box {
+    background: white;
+    color: #ff1493;
+    padding: 15px;
+    border-radius: 15px;
+    width: 90px;
+    font-weight: bold;
+}
+
+.heart {
+    position: absolute;
+    top: -50px;
+    color: white;
+    animation: fall 5s linear infinite;
+}
+
+@keyframes fall {
+    0% { transform: translateY(0); }
+    100% { transform: translateY(100vh); }
+}
